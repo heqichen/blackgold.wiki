@@ -1,0 +1,1 @@
+[https://medium.com/smartmechatronics/embedded-linux-boot-time-reduction-eda5f5b4c014](https://medium.com/smartmechatronics/embedded-linux-boot-time-reduction-eda5f5b4c014)
