@@ -70,6 +70,9 @@ then, using this SDCARD boot or resize the partition. or the file is too large f
 
 copy linux image, system.map and modules to corresponding folder. 
 
+Now the RT patch is finished.
+
+
 edit ```/boot/armbianEnv.txt```
 
 modify ```overlays``` to 
@@ -84,7 +87,7 @@ param_spidev_spi_bus=0
 
 
 
-Now the RT patch is finished.
+
 
 
 
