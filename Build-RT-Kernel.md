@@ -24,6 +24,19 @@ Since Linux kernel 5.10 is LTS, I download  [https://armbian.hosthatch.com/archi
 [https://mirrors.edge.kernel.org/pub/linux/kernel/projects/rt/](https://mirrors.edge.kernel.org/pub/linux/kernel/projects/rt/)
 
 
+# 3. Building Kernel
+All work will based on Linux kernel Version 5.10.78
+
+## Checkout linux source code
+```
+> cd linux-stable
+> git checkout tags/v5.10.78 -b v5.10.78
+```
+
+## 
+
+
+
 # 2. Flash image into TF card
 
 
