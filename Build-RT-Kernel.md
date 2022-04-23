@@ -58,9 +58,10 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- INSTALL_MOD_PATH=/home/heqichen
 ```System.map``` will generated at linux-stable/
 
 ## Build for nanopineo2 (H5) 
+Make sure CONFIG_EXPORT=y
 ```
-make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12 prepare
 make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12 menuconfig
+make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12 prepare
 make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12
 make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- INSTALL_MOD_PATH=/home/heqichen/heqichen/projects/epc/output/nanopineo2/mod/ modules_install -j12
 ```
