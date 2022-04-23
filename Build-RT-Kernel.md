@@ -1,4 +1,4 @@
-#1. download armbian image
+# 1. download armbian image
 
 -- NanoPI Neo --
 
@@ -9,9 +9,25 @@ https://www.armbian.com/nanopi-neo/
 https://www.armbian.com/nanopi-neo-2/
 
 Since Linux kernel 5.10 is LTS, I download  [https://armbian.hosthatch.com/archive/nanopineo/archive/Armbian_20.11.10_Nanopineo_focal_current_5.10.4.img.xz](https://armbian.hosthatch.com/archive/nanopineo/archive/Armbian_20.11.10_Nanopineo_focal_current_5.10.4.img.xz)
- 
+
+# 2. Prepare source code
+1. Armbian source
+
+[https://github.com/armbian/build.git](https://github.com/armbian/build.git)
+
+2. Linux Kernel source
+
+[https://mirrors.bfsu.edu.cn/git/linux-stable.git](https://mirrors.bfsu.edu.cn/git/linux-stable.git)
+
+3. Preemption RT Patch
+
+[https://mirrors.edge.kernel.org/pub/linux/kernel/projects/rt/](https://mirrors.edge.kernel.org/pub/linux/kernel/projects/rt/)
 
 
+# 2. Flash image into TF card
+
+
+# Reference
 
 | Linux Distribution | Version | Code |
 |--------------------|---------|------|
