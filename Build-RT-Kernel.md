@@ -33,7 +33,13 @@ All work will based on Linux kernel Version 5.10.78
 > git checkout tags/v5.10.78 -b v5.10.78
 ```
 
-## 
+## Apply the patch
+Copy ```patch/kernel/archive/sunxi-5.10/``` from armbian build folder.
+
+Be careful, apply series.conf first, then patch other patches, and finally apply RT patch
+
+## copy the config file
+ 
 
 
 
