@@ -117,3 +117,7 @@ param_spidev_spi_bus=0
 | Debian | 10 | Buster |
 | Debian | 11 | Bullseye |
 | Debian | 12 | Bookworm |
+
+
+## Testing
+[https://wiki.linuxfoundation.org/realtime/documentation/howto/tools/cyclictest/start#installation](https://wiki.linuxfoundation.org/realtime/documentation/howto/tools/cyclictest/start#installation)
