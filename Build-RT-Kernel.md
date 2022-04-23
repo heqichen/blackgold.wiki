@@ -45,7 +45,7 @@ from image or from ```config/kernel/linux-sunxi64-legacy.config``` to linux-stab
 
 ## Build for nanopineo (H3)
 
-Make sure CONFIG_EXPORT=y
+Make sure ```CONFIG_EXPORT=y``` in ```.config```
 
 ```
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -j12 menuconfig
@@ -58,7 +58,7 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- INSTALL_MOD_PATH=/home/heqichen
 ```System.map``` will generated at linux-stable/
 
 ## Build for nanopineo2 (H5) 
-Make sure CONFIG_EXPORT=y
+Make sure ```CONFIG_EXPORT=y``` in ```.config```
 ```
 make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12 menuconfig
 make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12 prepare
