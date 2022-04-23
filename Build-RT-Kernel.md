@@ -1,4 +1,4 @@
-1. download armbian image
+#1. download armbian image
 
 -- NanoPI Neo --
 
