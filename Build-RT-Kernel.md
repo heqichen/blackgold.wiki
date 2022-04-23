@@ -39,7 +39,35 @@ Copy ```patch/kernel/archive/sunxi-5.10/``` from armbian build folder.
 Be careful, apply series.conf first, then patch other patches, and finally apply RT patch
 
 ## copy the config file
- 
+from image or from ```config/kernel/linux-sunxi-legacy.config``` to liunx-stable/.config for H3
+
+from image or from ```config/kernel/linux-sunxi64-legacy.config``` to linux-stable/.config for H5
+
+## Build for nanopineo (H3)
+
+Make sure CONFIG_EXPORT=y
+
+```
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -j12 menuconfig
+# Select RT mode
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -j12 prepare
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -j12
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- INSTALL_MOD_PATH=/home/q518489/heqichen/project/epc/output/v5.10.78.2-rt/modules/ modules_install -j12
+```
+
+
+## Build for nanopineo2 (H5) 
+make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12 prepare
+make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12 menuconfig
+make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12
+make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- INSTALL_MOD_PATH=/home/q518489/heqichen/project/epc/output/v5.10.78.2-rt/modules/ modules_install -j12
+
+
+
+
+
+
+ IG_CC_VERSION_TEXT="arm-linux-gnueabihf-gcc (GNU Toolchain for the A-profil
 
 
 
