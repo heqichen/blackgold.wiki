@@ -52,26 +52,41 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -j12 menuconfig
 # Select RT mode
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -j12 prepare
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -j12
-make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- INSTALL_MOD_PATH=/home/q518489/heqichen/project/epc/output/v5.10.78.2-rt/modules/ modules_install -j12
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- INSTALL_MOD_PATH=/home/heqichen/heqichen/projects/epc/output/nanopineo/mod/ modules_install -j12
 ```
-
+```zImage``` will generated at linux-stable/arch/arm/boot
+```System.map``` will generated at linux-stable/
 
 ## Build for nanopineo2 (H5) 
+```
 make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12 prepare
 make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12 menuconfig
 make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12
-make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- INSTALL_MOD_PATH=/home/q518489/heqichen/project/epc/output/v5.10.78.2-rt/modules/ modules_install -j12
+make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- INSTALL_MOD_PATH=/home/heqichen/heqichen/projects/epc/output/nanopineo2/mod/ modules_install -j12
+```
+
+# 4. Flash the SD card
+then, using this SDCARD boot or resize the partition. or the file is too large for the partition
+
+copy linux image, system.map and modules to corresponding folder. 
+
+edit ```/boot/armbianEnv.txt```
+
+modify ```overlays``` to 
+```
+overlays=usbhost1 usbhost2 spi-spidev i2c0 i2c1
+```
+
+add a new line for ```param_spidev_spi_bus```
+```
+param_spidev_spi_bus=0
+```
 
 
 
+Now the RT patch is finished.
 
 
-
- IG_CC_VERSION_TEXT="arm-linux-gnueabihf-gcc (GNU Toolchain for the A-profil
-
-
-
-# 2. Flash image into TF card
 
 
 # Reference
