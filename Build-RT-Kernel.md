@@ -53,6 +53,7 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -j12 menuconfig
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -j12 prepare
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- -j12
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- INSTALL_MOD_PATH=/home/heqichen/heqichen/projects/epc/output/nanopineo/mod/ modules_install -j12
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- INSTALL_HDR_PATH=/home/heqichen/heqichen/projects/epc/output/nanopineo/header/ headers_install -j12
 ```
 ```zImage``` will generated at linux-stable/arch/arm/boot
 ```System.map``` will generated at linux-stable/
@@ -64,12 +65,18 @@ make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12 menuconfig
 make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12 prepare
 make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j12
 make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- INSTALL_MOD_PATH=/home/heqichen/heqichen/projects/epc/output/nanopineo2/mod/ modules_install -j12
+make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- INSTALL_HDR_PATH=/home/heqichen/heqichen/projects/epc/output/nanopineo2/header/ headers_install -j12
 ```
 
 # 4. Flash the SD card
 then, using this SDCARD boot or resize the partition. or the file is too large for the partition
 
 copy linux image, system.map and modules to corresponding folder. 
+
+modules to '''/lib/modules/'''
+
+headers to '''/usr/include/'''
+
 
 Now the RT patch is finished.
 
