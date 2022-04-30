@@ -68,6 +68,22 @@ make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- INSTALL_MOD_PATH=/home/heqichen
 make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- INSTALL_HDR_PATH=/home/heqichen/heqichen/projects/epc/output/nanopineo2/header/ headers_install -j12
 ```
 
+Increase I2C clock frequency to 400kHz. (Default freq is 100kHz which is too slow for my application)
+
+Modify ```arch/arm/boot/dts/sunxi-h3-h5.dtsi```: in ```i2c0: i2c@1c2ac00``` section, add one line below:
+```
+clock-frequency = <0x61A80>;
+or
+clock-frequency = <400000>;
+```
+then re-compile the dtbs
+```
+make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- dtbs
+```
+replace the ```arch/arm64/boot/dts/allwinner/sun50i-h5-nanopi-neo2-v1.1.dtb``` in /boot in image
+
+
+
 # 4. Flash the SD card
 then, using this SDCARD boot or resize the partition. or the file is too large for the partition
 
