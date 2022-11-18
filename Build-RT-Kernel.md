@@ -137,3 +137,5 @@ param_spidev_spi_bus=0
 
 ## Testing
 [https://wiki.linuxfoundation.org/realtime/documentation/howto/tools/cyclictest/start#installation](https://wiki.linuxfoundation.org/realtime/documentation/howto/tools/cyclictest/start#installation)
+
+[https://rt.wiki.kernel.org/index.php/RT_PREEMPT_HOWTO](https://rt.wiki.kernel.org/index.php/RT_PREEMPT_HOWTO)
